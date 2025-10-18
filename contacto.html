@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - TechPhone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- LOADER INICIAL -->
+    <div class="page-loader" id="pageLoader">
+        <div style="text-align: center; color: white;">
+            <div class="loading-spinner"></div>
+            <h3 style="margin-top: 20px; font-size: 1.5rem; animation: pulse 2s infinite;">📞 Contacto</h3>
+            <p style="margin-top: 10px; opacity: 0.8;">Preparando información...</p>
+        </div>
+    </div>
+    
+    <nav class="navbar">
+        <div class="nav-brand">
+            <img src="imagenes/Logo.png" alt="TechPhone Logo" class="logo-img">
+            <h1>TechPhone</h1>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Poner o quitar el boton de volver -->
+    <div class="container">
+        <a href="index.html" class=""></a>
+        
+        
+        <section class="contact-section">
+            <div class="contact-container">
+                <div class="contact-header">
+                    <h2>📞 Contáctanos</h2>
+                    <p>Estamos aquí para ayudarte. Ponte en contacto con nosotros por cualquier consulta</p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h3>Ubicación</h3>
+                                <p>Calle 25 #14-45, Centro<br>Sincelejo, Sucre - Colombia</p>
+                                <small>Frente al Parque Santander</small>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h3>Teléfonos</h3>
+                                <p><strong>Ventas:</strong> +57 5 282-4567</p>
+                                <p><strong>Soporte:</strong> +57 5 282-4568</p>
+                                <p><strong>WhatsApp:</strong> +57 300 123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p><strong>Ventas:</strong> ventas@techphone.com</p>
+                                <p><strong>Soporte:</strong> soporte@techphone.com</p>
+                                <p><strong>General:</strong> info@techphone.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-details">
+                                <h3>Horarios de Atención</h3>
+                                <p><strong>Lun - Vie:</strong> 8:00 AM - 8:00 PM</p>
+                                <p><strong>Sábados:</strong> 9:00 AM - 6:00 PM</p>
+                                <p><strong>Domingos:</strong> 10:00 AM - 4:00 PM</p>
+                                <small>Soporte 24/7 vía WhatsApp</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <div class="contact-form">
+                            <h3>💬 Envíanos un Mensaje</h3>
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <input type="text" id="nombre" placeholder="Tu nombre completo" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="email" placeholder="Tu email" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" id="telefono" placeholder="Tu teléfono (opcional)">
+                                </div>
+                                <div class="form-group">
+                                    <select id="asunto" required>
+                                        <option value="">Selecciona un tema</option>
+                                        <option value="ventas">Consulta de Ventas</option>
+                                        <option value="soporte">Soporte Técnico</option>
+                                        <option value="garantia">Garantía</option>
+                                        <option value="reparacion">Reparación</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <textarea id="mensaje" placeholder="Escribe tu mensaje aquí..." rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="submit-btn">📤 Enviar Mensaje</button>
+                            </form>
+                        </div>
+                        
+                        <div class="map-container">
+                            <h3>📍 Encuéntranos</h3>
+                            <div class="map-placeholder">
+                                <div class="map-content">
+                                    <h4>🏪 TechPhone Sincelejo</h4>
+                                    <p>Calle 25 #14-45, Centro</p>
+                                    <p>Sincelejo, Sucre</p>
+                                    <br>
+                                    <p><strong>Puntos de referencia:</strong></p>
+                                    <p>• Frente al Parque Santander</p>
+                                    <p>• A 2 cuadras del Centro Comercial</p>
+                                    <p>• Cerca de la Alcaldía Municipal</p>
+                                    <br>
+                                    <a href="https://maps.google.com" target="_blank" class="map-link"> Ver en Google Maps</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="imagenes/Logo.png" alt="TechPhone Logo" width="40">
+                    <h3>TechPhone</h3>
+                </div>
+                <p>Tu tienda de confianza para smartphones y tecnología en Sincelejo.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>🌐 Síguenos</h3>
+                <div class="social-links">
+                    <a href="#" title="Instagram"><img src="imagenes/instagram.png" alt="Instagram" width="35"></a>
+                    <a href="#" title="Facebook"><img src="imagenes/facebook.png" alt="Facebook" width="35"></a>
+                    <a href="#" title="WhatsApp"><img src="imagenes/whatsapp.png" alt="WhatsApp" width="35"></a>
+                    <a href="#" title="YouTube"><img src="imagenes/youtube.png" alt="YouTube" width="40"></a>
+                </div>
+                <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">© 2024 TechPhone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Contact Form
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nombre = document.getElementById('nombre').value;
+            const email = document.getElementById('email').value;
+            const telefono = document.getElementById('telefono').value;
+            const asunto = document.getElementById('asunto').value;
+            const mensaje = document.getElementById('mensaje').value;
+            
+            if (nombre && email && asunto && mensaje) {
+                alert(`¡Gracias ${nombre}! Tu mensaje ha sido enviado. Te contactaremos pronto.`);
+                document.getElementById('contactForm').reset();
+            }
+        });
+    </script>
+</body>
+</html>
